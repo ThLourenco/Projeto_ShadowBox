@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador box-shadow</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <script src="js/js.js" defer></script>
+</head>
+
+<body>
+    <idv id="box-shadow-genarator">
+        <div id="controls-container">
+            <h2>Configuração da Box shadow:</h2>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="range-input">Deslocamento horizontal</label>
+                    <input type="range" id="horizontal" name="horizontal" min="-100" max="100" value="5">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="horizontal-value" id="horizontal-value">
+                    <p>px</p>
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="range-input">Deslocamento Vertical</label>
+                    <input type="range" id="vertical" name="Vertical" min="-100" max="100" value="5">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="vertical-value" id="vertical-value">
+                    <p>px</p>
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="range-input">Intensidade do borrão (Blur)</label>
+                    <input type="range" id="blur" name="blur" min="0" max="100" value="10">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="blur-value" id="blur-value">
+                    <p>px</p>
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="range-input">Intensidade do espalhamento (Spread)</label>
+                    <input type="range" id="spread" name="spread" min="-100" max="100" value="5">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="spread-value" id="spread-value">
+                    <p>px</p>
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="horizontal">Cor da sombra:</label>
+                    <input type="color" id="color" name="color"  value="#000000">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="color-value" id="color-value">
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="opacity">Opacidade</label>
+                    <input type="range" id="opacity" name="opacity" min="0" max="1" value="1" step="0.01">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="opacity-value" id="opacity-value">
+                    <p>px</p>
+                </div>
+            </div>
+
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="opacity">Opacidade</label>
+                    <input type="range" id="opacity" name="opacity" min="0" max="1" value="1" step="0.01">
+                </div>
+                <div class="reference-input">
+                    <input type="text" name="opacity-value" id="opacity-value">
+                    <p>px</p>
+                </div>
+            </div>
+            <div class="form-control">
+                <div class="range-input">
+                    <label for="opacity">Sombra interna (inset)</label>
+                    <input type="checkbox" name="inset" id="inset">
+                </div>
+            </div>
+        </div>
+
+        <div id="preview">
+            <h2>Preview do efeito gerado:</h2>
+            <div id="box"></div>
+        </div>
+    </idv>
+    <div id="generated-rule">
+        <h2>Copie e cole seu arquivo Css:</h2>
+        <div id="rules-area">
+            <div id="rule">Box-shadow: <span></span>;</div>
+            <div id="webkit-rule">webkit-shadow: <span></span>;</div>
+            <div id="moz-rule">moz-shadow: <span></span>;</div>
+        </div>
+        <p id="copy-instructions">Clique no quadro acima para copiar as regras</p>
+    </div>
+</body>
+
+</html>
